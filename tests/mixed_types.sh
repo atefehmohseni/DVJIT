@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# mixed types script yep
 given="$(./bin/badlang ../examples/mixed_types.bad 2>&1)"
 expected="4
 hello world
