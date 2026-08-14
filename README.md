@@ -15,7 +15,7 @@ $ sudo -H python3 -m pip install wheel
 $ sudo -H python3 -m pip install pwntools
 ```
 
-## Build
+## Build. 
 
 ```bash
 $ cd badlang
